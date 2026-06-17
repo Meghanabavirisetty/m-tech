@@ -1,0 +1,4 @@
+Flask
+TensorFlow
+NumPy
+Pillow
